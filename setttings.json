@@ -1,0 +1,12 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.debug.settings.console": "internalConsole",
+    "java.format.settings.url": "",
+    "java.format.settings.profile": "GoogleStyle"
+}
